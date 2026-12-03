@@ -10,7 +10,7 @@ building hands-on IAM projects in my own Microsoft Entra ID tenant.
 MSc in Cyber Security (thesis: security of CI/CD DevSecOps pipelines) · ISC2 CC
 
 ### 🔐 IAM portfolio
-Three projects in my Entra ID lab tenant for a fictional German energy company, *NordGrid GmbH*.
+Four projects in my Entra ID lab tenant for a fictional German energy company, *NordGrid GmbH*.
 Each one is written in PowerShell with Microsoft Graph, tested with Pester in GitHub Actions,
 and documented with the business reason behind every control.
 
@@ -18,12 +18,13 @@ and documented with the business reason behind every control.
 |---|---|---|
 | 1 | [**Identity lifecycle automation**](https://github.com/HassanNadeemCyberSec/entra-id-jml-automation) | Joiner-mover-leaver automation from an HR export: role-based groups, session revocation for leavers, orphan-account detection, audit log. Run live in the tenant. |
 | 2 | [**Conditional Access framework**](https://github.com/HassanNadeemCyberSec/entra-id-conditional-access-framework) | Six Conditional Access policies as code (MFA, legacy auth, location, device), each with a business justification, a break-glass exclusion and a deploy script that refuses unsafe policies. 72 tests. |
-| 3 | [**Non-human identity inventory**](https://github.com/HassanNadeemCyberSec/entra-id-nonhuman-identity-inventory) | Finds every app registration and service principal and scores it against 14 risk rules (admin roles, dangerous permissions, long-lived secrets, missing owners). Run live; found a real leftover admin consent. 47 tests. |
+| 3 | [**Access review (recertification)**](https://github.com/HassanNadeemCyberSec/entra-id-access-review) | Compares every account's groups, admin roles and MFA with HR data (15 rules: leavers, orphans, access drift, segregation of duties, admins without MFA), sends each manager a review file, removes what they reject with safety guards, and produces before/after audit evidence. 58 tests. |
+| 4 | [**Non-human identity inventory**](https://github.com/HassanNadeemCyberSec/entra-id-nonhuman-identity-inventory) | Finds every app registration and service principal and scores it against 14 risk rules (admin roles, dangerous permissions, long-lived secrets, missing owners). Run live; found a real leftover admin consent. 47 tests. |
 
-People → how people sign in → the identities that are not people.
+People → how people sign in → who still needs which access → the identities that are not people.
 
 ### 🔍 Areas of expertise
-- **Identity & Access Management** — Entra ID user lifecycle (JML), role-based access, Conditional Access, app registrations and service principals, least privilege
+- **Identity & Access Management** — Entra ID user lifecycle (JML), role-based access, Conditional Access, app registrations and service principals, access reviews and segregation of duties, least privilege
 - **Security Monitoring & Alert Triage** — SOC operations, SIEM log analysis, false-positive tuning
 - **Incident Response** — investigation, containment, escalation and incident reporting
 - **Threat Detection** — IOC enrichment, lateral movement and C2 detection, MITRE ATT&CK
