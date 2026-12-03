@@ -37,7 +37,7 @@ People → how people sign in → the identities that are not people.
 | Automation | PowerShell, Pester, GitHub Actions, Git |
 | SIEM / Log Analysis | FortiAnalyzer, Splunk fundamentals |
 | Network Detection (NDR / IDS) | Vectra NDR, FireEye NX |
-| Endpoint (EDR) | Trend Micro EDR |
+| Endpoint / Email (EDR, XDR) | Trend Micro full suite (antivirus, EDR, XDR, email security) |
 | Vulnerability Management | Tenable SC |
 | Platforms | Linux CLI, Kali Linux, VMware |
 | Frameworks | MITRE ATT&CK, NIST CSF, ISO 27001 |
