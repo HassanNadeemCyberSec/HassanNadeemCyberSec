@@ -1,39 +1,53 @@
 # Hi, I'm Hassan 👋
-**SOC Analyst | Threat Detection & Hunting | Incident Response | Vulnerability Management** — Berlin, Germany
+**SOC Analyst moving into Identity & Access Management (IAM)** | Microsoft Entra ID · PowerShell · Microsoft Graph | Berlin, Germany
 
 I'm a security analyst with 2.5 years of security experience, including nearly 2 years in a SOC
-monitoring a critical-infrastructure environment across SIEM, firewall, NDR, EDR and
-vulnerability management platforms. I hold an MSc in Cyber Security (thesis: security
-analysis and risk mitigation in CI/CD DevSecOps pipelines) and the ISC2 CC certification.
+monitoring critical infrastructure (energy sector) across SIEM, firewall, NDR, EDR and
+vulnerability management platforms. In the SOC I saw how many incidents start with an identity:
+a stolen password, an over-privileged account, a forgotten app secret. That is why I am now
+building hands-on IAM projects in my own Microsoft Entra ID tenant.
+
+MSc in Cyber Security (thesis: security of CI/CD DevSecOps pipelines) · ISC2 CC
+
+### 🔐 IAM portfolio
+Three projects in my Entra ID lab tenant for a fictional German energy company, *NordGrid GmbH*.
+Each one is written in PowerShell with Microsoft Graph, tested with Pester in GitHub Actions,
+and documented with the business reason behind every control.
+
+| # | Project | What it does |
+|---|---|---|
+| 1 | [**Identity lifecycle automation**](https://github.com/HassanNadeemCyberSec/entra-id-jml-automation) | Joiner-mover-leaver automation from an HR export: role-based groups, session revocation for leavers, orphan-account detection, audit log. Run live in the tenant. |
+| 2 | [**Conditional Access framework**](https://github.com/HassanNadeemCyberSec/entra-id-conditional-access-framework) | Six Conditional Access policies as code (MFA, legacy auth, location, device), each with a business justification, a break-glass exclusion and a deploy script that refuses unsafe policies. 72 tests. |
+| 3 | [**Non-human identity inventory**](https://github.com/HassanNadeemCyberSec/entra-id-nonhuman-identity-inventory) | Finds every app registration and service principal and scores it against 14 risk rules (admin roles, dangerous permissions, long-lived secrets, missing owners). Run live; found a real leftover admin consent. 47 tests. |
+
+People → how people sign in → the identities that are not people.
 
 ### 🔍 Areas of expertise
-- **Security Monitoring & Alert Triage** — 24/7 SOC operations, SIEM log analysis, false-positive tuning
-- **Threat Detection & Threat Hunting** — hypothesis-driven hunting, IOC/IOA analysis, MITRE ATT&CK mapping
+- **Identity & Access Management** — Entra ID user lifecycle (JML), role-based access, Conditional Access, app registrations and service principals, least privilege
+- **Security Monitoring & Alert Triage** — SOC operations, SIEM log analysis, false-positive tuning
 - **Incident Response** — investigation, containment, escalation and incident reporting
-- **Vulnerability Management** — scanning, risk-based prioritisation and remediation tracking (Tenable SC)
-- **Network Security** — firewall log analysis, network traffic analysis, NDR, network segmentation
-- **Endpoint Security** — EDR alert investigation and malware triage
-- **DevSecOps & CI/CD Security** — SAST, secret scanning, dependency scanning, pipeline hardening
+- **Threat Detection** — IOC enrichment, lateral movement and C2 detection, MITRE ATT&CK
+- **Vulnerability Management** — risk-based prioritisation and remediation tracking (Tenable SC)
+- **Automation & DevSecOps** — PowerShell, Microsoft Graph, Pester, GitHub Actions, SAST and secret scanning
 
 ### 🛠️ Tools & technologies
 | Category | Tools |
 |---|---|
-| SIEM / Log Analysis | FortiAnalyzer |
+| Identity | Microsoft Entra ID, Microsoft Graph, Conditional Access |
+| Automation | PowerShell, Pester, GitHub Actions, Git |
+| SIEM / Log Analysis | FortiAnalyzer, Splunk fundamentals |
 | Network Detection (NDR / IDS) | Vectra NDR, FireEye NX |
 | Endpoint (EDR) | Trend Micro EDR |
 | Vulnerability Management | Tenable SC |
-| Firewall | FortiGate (via FortiAnalyzer), pfSense |
-| Platforms | Kali Linux, Linux CLI, VMware, Git |
-| Frameworks | MITRE ATT&CK, Cyber Kill Chain, NIST CSF |
+| Platforms | Linux CLI, Kali Linux, VMware |
+| Frameworks | MITRE ATT&CK, NIST CSF, ISO 27001 |
 
-### 📂 Featured projects
-- [devsecops-thesis-pipeline](https://github.com/HassanNadeemCyberSec/devsecops-thesis-pipeline) — CI/CD pipeline security analysis from my MSc thesis
-- 🚧 **home-soc-lab** — virtual SOC lab with pfSense firewall segmentation (coming soon)
-- 🚧 **wazuh-detections** — attack simulation, threat hunting & detection rules mapped to MITRE ATT&CK (coming soon)
+### 🎓 Other projects
+- [devsecops-thesis-pipeline](https://github.com/HassanNadeemCyberSec/devsecops-thesis-pipeline) — MSc thesis: GitHub Actions pipeline with CodeQL, OWASP ZAP and Trivy against OWASP Juice Shop
 
 ### 📜 Certifications
 - ISC2 Certified in Cybersecurity (CC)
-- CompTIA Security+ — in progress
+- CompTIA Security+ (SY0-701) — in progress
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/hassan-nadeem-0b7729253)
+[LinkedIn](https://www.linkedin.com/in/hassan-nadeem-0b7729253) · open to IAM and SOC roles in Germany
