@@ -10,7 +10,7 @@ building hands-on IAM projects in my own Microsoft Entra ID tenant.
 MSc in Cyber Security (thesis: security of CI/CD DevSecOps pipelines) · ISC2 CC
 
 ### 🔐 IAM portfolio
-Four projects in my Entra ID lab tenant for a fictional German energy company, *NordGrid GmbH*.
+Five projects in my Entra ID lab tenant for a fictional German energy company, *NordGrid GmbH*.
 Each one is written in PowerShell with Microsoft Graph, tested with Pester in GitHub Actions,
 and documented with the business reason behind every control.
 
@@ -20,8 +20,9 @@ and documented with the business reason behind every control.
 | 2 | [**Conditional Access framework**](https://github.com/HassanNadeemCyberSec/entra-id-conditional-access-framework) | Six Conditional Access policies as code (MFA, legacy auth, location, device), each with a business justification, a break-glass exclusion and a deploy script that refuses unsafe policies. 72 tests. |
 | 3 | [**Access review (recertification)**](https://github.com/HassanNadeemCyberSec/entra-id-access-review) | Compares every account's groups, admin roles and MFA with HR data (15 rules: leavers, orphans, access drift, segregation of duties, admins without MFA), sends each manager a review file, removes what they reject with safety guards, and produces before/after audit evidence. Run live; removed a leftover Global Administrator and access drift. 62 tests. |
 | 4 | [**Non-human identity inventory**](https://github.com/HassanNadeemCyberSec/entra-id-nonhuman-identity-inventory) | Finds every app registration and service principal and scores it against 14 risk rules (admin roles, dangerous permissions, long-lived secrets, missing owners). Run live; found a real leftover admin consent. 47 tests. |
+| 5 | [**AD vs Entra ID vs Okta**](https://github.com/HassanNadeemCyberSec/iam-platform-comparison) | Written comparison of user creation, MFA and the joiner-mover-leaver lifecycle on the three platforms, with one HR-driven engine that generates the exact AD cmdlets, Graph and Okta API calls for each. 40 tests. |
 
-People → how people sign in → who still needs which access → the identities that are not people.
+People → how people sign in → who still needs which access → the identities that are not people → how the platforms compare.
 
 ### 🔍 Areas of expertise
 - **Identity & Access Management** — Entra ID user lifecycle (JML), role-based access, Conditional Access, app registrations and service principals, access reviews and segregation of duties, least privilege
